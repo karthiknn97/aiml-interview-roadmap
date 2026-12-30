@@ -127,7 +127,11 @@ By Afshine and Shervine Amidi (MIT licence). The four *super* cheatsheets are th
 | [CS231A 02 single view metrology](https://web.stanford.edu/class/cs231a/course_notes/02-single-view-metrology.pdf) | PDF | web.stanford.edu |
 | [CS231A 03 epipolar geometry](https://web.stanford.edu/class/cs231a/course_notes/03-epipolar-geometry.pdf) | PDF | web.stanford.edu |
 | [CS231A 04 stereo systems](https://web.stanford.edu/class/cs231a/course_notes/04-stereo-systems.pdf) | PDF | web.stanford.edu |
+| [CS231A 05 active volumetric stereo](https://web.stanford.edu/class/cs231a/course_notes/05-active-volumetric-stereo.pdf) | PDF | web.stanford.edu |
+| [CS231A 06 fitting matching](https://web.stanford.edu/class/cs231a/course_notes/06-fitting-matching.pdf) | PDF | web.stanford.edu |
+| [CS231A 07 representation learning](https://web.stanford.edu/class/cs231a/course_notes/07-representation-learning.pdf) | PDF | web.stanford.edu |
 | [CS231A 08 monocular depth estimation](https://web.stanford.edu/class/cs231a/course_notes/08-monocular_depth_estimation.pdf) | PDF | web.stanford.edu |
+| [CS231A 09 optical flow](https://web.stanford.edu/class/cs231a/course_notes/09-optical-flow.pdf) | PDF | web.stanford.edu |
 | [CS231A 10 optimal estimation](https://web.stanford.edu/class/cs231a/course_notes/10-optimal-estimation.pdf) | PDF | web.stanford.edu |
 | [Micro Lie Theory State Estimation Sola](https://arxiv.org/abs/1812.01537) | PDF | arxiv.org |
 | [OpenCV Python v5](https://github.com/a-anjos/python-opencv/blob/HEAD/cv2cheatsheet-v5.pdf) | PDF | github.com/a-anjos |
