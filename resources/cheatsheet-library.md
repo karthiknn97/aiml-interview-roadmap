@@ -133,8 +133,57 @@ By Afshine and Shervine Amidi (MIT licence). The four *super* cheatsheets are th
 | [CS231A 08 monocular depth estimation](https://web.stanford.edu/class/cs231a/course_notes/08-monocular_depth_estimation.pdf) | PDF | web.stanford.edu |
 | [CS231A 09 optical flow](https://web.stanford.edu/class/cs231a/course_notes/09-optical-flow.pdf) | PDF | web.stanford.edu |
 | [CS231A 10 optimal estimation](https://web.stanford.edu/class/cs231a/course_notes/10-optimal-estimation.pdf) | PDF | web.stanford.edu |
+| [Guide Flow Matching Guide and Code Meta 2024](https://arxiv.org/abs/2412.06264) | PDF | arxiv.org |
+| [Guide JEPA LeCun Path Towards Autonomous Machine Intelligence 2022](https://archive.org/download/a-path-towards-autonomous-machine-intelligence/Yann%20LeCun%20-%20A%20Path%20Towards%20Autonomous%20Machine%20Intelligence%20Version%200.9.2%2C%202022-06-27.pdf) | PDF | archive.org |
+| [Guide SSL Cookbook Balestriero 2023](https://arxiv.org/abs/2304.12210) | PDF | arxiv.org |
+| [Lecture Feature Descriptors SIFT Cornell](https://www.cs.cornell.edu/courses/cs5670/2017sp/lectures/lec05_descriptors_web.pdf) | PDF | cs.cornell.edu |
+| [Lecture Harris Corners Invariant Features UNC](https://www.cs.unc.edu/~ronisen/teaching/fall_2023/pdf_slides/lecture8_features-2.pdf) | PDF | cs.unc.edu |
+| [Lecture Image Formation UTAustin](https://www.cs.utexas.edu/~grauman/courses/spring2011/slides/lecture15_image_formation.pdf) | PDF | cs.utexas.edu |
+| [Lecture Local Features UMass](https://cvl-umass.github.io/intro-cv-spring-2025/assets/notes/localfeatures.pdf) | PDF | cvl-umass.github.io |
 | [Micro Lie Theory State Estimation Sola](https://arxiv.org/abs/1812.01537) | PDF | arxiv.org |
 | [OpenCV Python v5](https://github.com/a-anjos/python-opencv/blob/HEAD/cv2cheatsheet-v5.pdf) | PDF | github.com/a-anjos |
+| [Paper BEVFormer 2022](https://arxiv.org/abs/2203.17270) | PDF | arxiv.org |
+| [Paper BEVFusion 2022](https://arxiv.org/abs/2205.13542) | PDF | arxiv.org |
+| [Paper ByteTrack 2021](https://arxiv.org/abs/2110.06864) | PDF | arxiv.org |
+| [Paper CenterPoint 2020](https://arxiv.org/abs/2006.11275) | PDF | arxiv.org |
+| [Paper CLIP 2021](https://arxiv.org/abs/2103.00020) | PDF | arxiv.org |
+| [Paper Co DETR 2022](https://arxiv.org/abs/2211.12860) | PDF | arxiv.org |
+| [Paper ConvNeXt 2022](https://arxiv.org/abs/2201.03545) | PDF | arxiv.org |
+| [Paper DeepSORT 2017](https://arxiv.org/abs/1703.07402) | PDF | arxiv.org |
+| [Paper Deformable DETR 2020](https://arxiv.org/abs/2010.04159) | PDF | arxiv.org |
+| [Paper DeiT 2020](https://arxiv.org/abs/2012.12877) | PDF | arxiv.org |
+| [Paper Depth Anything 2024](https://arxiv.org/abs/2401.10891) | PDF | arxiv.org |
+| [Paper DETR 2020](https://arxiv.org/abs/2005.12872) | PDF | arxiv.org |
+| [Paper DINO DETR 2022](https://arxiv.org/abs/2203.03605) | PDF | arxiv.org |
+| [Paper DINOv2 2023](https://arxiv.org/abs/2304.07193) | PDF | arxiv.org |
+| [Paper DINOv3 2025](https://arxiv.org/abs/2508.10104) | PDF | arxiv.org |
+| [Paper Grounding DINO 2023](https://arxiv.org/abs/2303.05499) | PDF | arxiv.org |
+| [Paper I JEPA 2023](https://arxiv.org/abs/2301.08243) | PDF | arxiv.org |
+| [Paper Lift Splat Shoot 2020](https://arxiv.org/abs/2008.05711) | PDF | arxiv.org |
+| [Paper MAE Masked Autoencoders 2021](https://arxiv.org/abs/2111.06377) | PDF | arxiv.org |
+| [Paper Mask2Former 2021](https://arxiv.org/abs/2112.01527) | PDF | arxiv.org |
+| [Paper NeRF 2020](https://arxiv.org/abs/2003.08934) | PDF | arxiv.org |
+| [Paper Occ3D 2023](https://arxiv.org/abs/2304.14365) | PDF | arxiv.org |
+| [Paper PointNet 2016](https://arxiv.org/abs/1612.00593) | PDF | arxiv.org |
+| [Paper PointPillars 2018](https://arxiv.org/abs/1812.05784) | PDF | arxiv.org |
+| [Paper RAFT Optical Flow 2020](https://arxiv.org/abs/2003.12039) | PDF | arxiv.org |
+| [Paper RT DETR 2023](https://arxiv.org/abs/2304.08069) | PDF | arxiv.org |
+| [Paper RTMDet 2022](https://arxiv.org/abs/2212.07784) | PDF | arxiv.org |
+| [Paper RTMO 2023](https://arxiv.org/abs/2312.07526) | PDF | arxiv.org |
+| [Paper RTMPose 2023](https://arxiv.org/abs/2303.07399) | PDF | arxiv.org |
+| [Paper SAM 2 2024](https://arxiv.org/abs/2408.00714) | PDF | arxiv.org |
+| [Paper SAM Segment Anything 2023](https://arxiv.org/abs/2304.02643) | PDF | arxiv.org |
+| [Paper SigLIP 2023](https://arxiv.org/abs/2303.15343) | PDF | arxiv.org |
+| [Paper SORT 2016](https://arxiv.org/abs/1602.00763) | PDF | arxiv.org |
+| [Paper Swin Transformer 2021](https://arxiv.org/abs/2103.14030) | PDF | arxiv.org |
+| [Paper Token Merging ToMe 2022](https://arxiv.org/abs/2210.09461) | PDF | arxiv.org |
+| [Paper UniAD 2022](https://arxiv.org/abs/2212.10156) | PDF | arxiv.org |
+| [Paper V JEPA 2 2025](https://arxiv.org/abs/2506.09985) | PDF | arxiv.org |
+| [Paper V JEPA 2024](https://arxiv.org/abs/2404.08471) | PDF | arxiv.org |
+| [Paper VideoMAE 2022](https://arxiv.org/abs/2203.12602) | PDF | arxiv.org |
+| [Paper ViT An Image is Worth 16x16 Words 2020](https://arxiv.org/abs/2010.11929) | PDF | arxiv.org |
+| [Survey SSL for Vision Transformers 2024](https://arxiv.org/abs/2408.17059) | PDF | arxiv.org |
+| [Survey Transformer Sensor Fusion Autonomous Driving 2023](https://arxiv.org/abs/2302.11481) | PDF | arxiv.org |
 | [torchvision Cheatsheet nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/11-Computer-Vision/torchvision.md) | Web page | github.com/nadeem-majeedch |
 | [YOLO Detection Metrics mAP IoU Ultralytics](https://github.com/ultralytics/ultralytics/blob/main/docs/en/guides/yolo-performance-metrics.md) | Web page | github.com/ultralytics |
 

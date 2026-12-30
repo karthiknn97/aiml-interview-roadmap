@@ -17,6 +17,7 @@ A free, structured plan for **Applied AI / ML Engineer** interviews: a day-by-da
 | 💎 | [**Interview gems**](interview-gems/README.md): trap questions, derivations, debugging scenarios and follow-ups, each with *why it's asked*, a strong answer, the trap and a source | 332 gems + 175 rapid-fire |
 | 🃏 | [**Flashcards**](flashcards/README.md): the definitions you must say fluently, in 7 decks | 164 cards |
 | 🎬 | [**Visual guides**](guides/visual-guides.md): a verified animation or interactive explainer for every day, plus the must-draw whiteboard diagrams | 28 days + 25 diagrams |
+| 👁️ | [**Modern computer vision cheatsheet**](guides/modern-computer-vision.md): backbones, ViT/Swin, YOLO, the DETR family, RTMDet/RTMPose, SAM 1–3, DINO/MAE/JEPA, CLIP/VLMs, BEV/3D and deployment, plus quick-fire answers | 12 sections |
 | 🧪 | [**Notebooks**](notebooks/README.md): weekly from-scratch exercises with asserts, plus solutions | 4 + 4 |
 | 📚 | [**Cheatsheet library**](resources/cheatsheet-library.md): Stanford/MIT cheatsheets and ~300 open sheets, grouped by topic and linked to the original source | ~300 links |
 | 📅 | [**Calendar**](calendar/study-plan.ics): import the whole plan into Outlook, Google or Apple Calendar | 28 events |
@@ -53,7 +54,7 @@ The scripts need only Python 3.9+ (standard library). The notebooks need `pip in
 roadmap/            4-week crash plan and 20-week extended plan
 interview-gems/     8 topic files of interview questions + anki/ exports
 flashcards/         7 flashcard decks + anki/ exports
-guides/             visual-first guide (videos, interactive explainers, must-draw diagrams)
+guides/             visual-first guide and the modern computer vision cheatsheet
 notebooks/          weekly starter notebooks + solutions/
 resources/          cheatsheet library, AI-engineering cheat-sheet index, online references
 templates/          gap log
