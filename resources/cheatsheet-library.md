@@ -3,7 +3,7 @@
 Every cheatsheet the roadmaps refer to, grouped by topic. All links go to the **original source**;
 nothing third-party is copied into this repo. Each item belongs to its authors, so follow the licence on the source page.
 
-Jump to: [Stanford and MIT course cheatsheets](#stanford-and-mit-course-cheatsheets) · [Other core PDFs](#other-core-pdfs) · [01 Math for AI](#01-math-for-ai) · [02 Python and data tools](#02-python-and-data-tools) · [03 Machine learning](#03-machine-learning) · [04 Deep learning](#04-deep-learning) · [05 Computer vision](#05-computer-vision) · [06 NLP and LLMs](#06-nlp-and-llms) · [07 MLOps and ML system design](#07-mlops-and-ml-system-design) · [08 Reinforcement learning](#08-reinforcement-learning) · [09 Interview prep](#09-interview-prep) · [10 DSA and coding interviews](#10-dsa-and-coding-interviews) · [11 AI engineering cheat sheets](#11-ai-engineering-cheat-sheets)
+Jump to: [Stanford and MIT course cheatsheets](#stanford-and-mit-course-cheatsheets) · [Other core PDFs](#other-core-pdfs) · [01 Math for AI](#01-math-for-ai) · [02 Python and data tools](#02-python-and-data-tools) · [03 Machine learning](#03-machine-learning) · [04 Deep learning](#04-deep-learning) · [05 Computer vision](#05-computer-vision) · [06 NLP and LLMs](#06-nlp-and-llms) · [07 MLOps and ML system design](#07-mlops-and-ml-system-design) · [08 Reinforcement learning](#08-reinforcement-learning) · [09 Interview prep](#09-interview-prep) · [10 DSA and coding interviews](#10-dsa-and-coding-interviews) · [11 AI engineering cheat sheets](#11-ai-engineering-cheat-sheets) · [12 Agentic AI](#12-agentic-ai)
 
 ## Stanford and MIT course cheatsheets
 
@@ -256,15 +256,169 @@ By Afshine and Shervine Amidi (MIT licence). The four *super* cheatsheets are th
 
 ## 06 NLP and LLMs
 
+### Cheatsheets
+
 | Sheet | Format | Source |
 |---|---|---|
 | [AI Systems Cheatsheets RAG Agents Evals sraodev](https://github.com/sraodev/awesome-opensource-ai-cheat-sheets) | Web page | github.com/sraodev |
+| [Cost and Tokens YoungAlpaccino](https://github.com/YoungAlpaccino/llm-cheatsheets/blob/main/cheatsheets/cost-and-tokens.md) | Web page | github.com/YoungAlpaccino |
 | [HuggingFace Cheatsheet Abonia](https://github.com/Abonia1/HuggingFace-CheatSheet/blob/HEAD/HuggingFace%20Cheat%20Sheet.pdf) | PDF | github.com/Abonia1 |
 | [HuggingFace DataCamp](https://media.datacamp.com/cms/working-with-hugging-face.pdf) | PDF | media.datacamp.com |
+| [HuggingFace LLMs nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/08-LLM/huggingface.md) | Web page | github.com/nadeem-majeedch |
+| [LiteLLM nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/08-LLM/litellm.md) | Web page | github.com/nadeem-majeedch |
+| [LLM API Quickstart YoungAlpaccino](https://github.com/YoungAlpaccino/llm-cheatsheets/blob/main/cheatsheets/api-quickstart.md) | Web page | github.com/YoungAlpaccino |
+| [LLM Concepts nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/08-LLM/llm-concepts.md) | Web page | github.com/nadeem-majeedch |
 | [LLM Course Roadmap mlabonne](https://github.com/mlabonne/llm-course/blob/HEAD/README.md) | Web page | github.com/mlabonne |
 | [LLM FineTuning LoRA QLoRA DPO arnabdey](https://www.arnabdey.co/ai-cheatsheet/llm-finetuning-lora-qlora-pytorch-cheatsheet.html) | PDF | arnabdey.co |
+| [Model Selection YoungAlpaccino](https://github.com/YoungAlpaccino/llm-cheatsheets/blob/main/cheatsheets/model-selection.md) | Web page | github.com/YoungAlpaccino |
 | [NLP Cheatsheet h9tect](https://github.com/h9-tect/AI-cheatsheets/blob/HEAD/NLP.md) | Web page | github.com/h9-tect |
 | [NLP Python spaCy NLTK](https://github.com/janlukasschroeder/nlp-cheat-sheet-python/blob/HEAD/README.md) | Web page | github.com/janlukasschroeder |
+| [Ollama nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/08-LLM/ollama.md) | Web page | github.com/nadeem-majeedch |
+| [Prompt Engineering YoungAlpaccino](https://github.com/YoungAlpaccino/llm-cheatsheets/blob/main/cheatsheets/prompt-engineering.md) | Web page | github.com/YoungAlpaccino |
+
+### LLM internals (ARIS one-pagers)
+
+| Sheet | Format | Source |
+|---|---|---|
+| [01 Tokenization](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/tokenization_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [02 Attention](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/attention_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [03 Transformer Block](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/transformer_block_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [04 Normalization Initialization](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/normalization_init_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [05 Optimizers LR Schedules](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/optimizer_lr_schedule_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [06 Long Context RoPE YaRN MLA](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/long_context_rope_yarn_mla_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [07 Linear Sparse Attention](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/linear_sparse_attention_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [08 Mixture of Experts](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/moe_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [09 LLM Pretraining Pipeline](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/llm_pretraining_pipeline_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [10 Distributed Training](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/distributed_training_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [11 LoRA PEFT](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/lora_peft_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [12 RLHF PPO DPO GRPO](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/rlhf_dpo_grpo_ppo_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [13 KL Divergence in RLHF](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/kl_divergence_rlhf_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [14 On Policy Distillation](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/llm_opd_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [15 Reasoning Models](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/reasoning_models_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [16 KV Cache Speculative Decoding](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/kv_cache_speculative_decoding_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [17 Quantization](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/quantization_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [18 LLM Inference Serving](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/llm_inference_serving_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [19 VLM Multimodal](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/vlm_multimodal_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [20 RAG Embedding Retrieval](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/rag_embedding_retrieval_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [21 LLM Evaluation Benchmarking](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/llm_evaluation_benchmarking_tutorial_en.md) | Web page | github.com/wanshuiyin |
+
+### RAG and vector search
+
+| Sheet | Format | Source |
+|---|---|---|
+| [01 RAG Overview nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/09-RAG/rag.md) | Web page | github.com/nadeem-majeedch |
+| [02 Chunking nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/09-RAG/chunking.md) | Web page | github.com/nadeem-majeedch |
+| [03 Embeddings nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/09-RAG/embeddings.md) | Web page | github.com/nadeem-majeedch |
+| [04 Retrieval Hybrid MMR nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/09-RAG/retrieval.md) | Web page | github.com/nadeem-majeedch |
+| [05 Reranking nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/09-RAG/reranking.md) | Web page | github.com/nadeem-majeedch |
+| [06 RAG Evaluation nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/09-RAG/rag-evaluation.md) | Web page | github.com/nadeem-majeedch |
+| [07 FAISS nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/09-RAG/faiss.md) | Web page | github.com/nadeem-majeedch |
+| [08 Chroma nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/09-RAG/chroma.md) | Web page | github.com/nadeem-majeedch |
+| [09 Qdrant nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/09-RAG/qdrant.md) | Web page | github.com/nadeem-majeedch |
+| [10 Weaviate nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/09-RAG/weaviate.md) | Web page | github.com/nadeem-majeedch |
+| [11 Pinecone nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/09-RAG/pinecone.md) | Web page | github.com/nadeem-majeedch |
+| [12 Milvus nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/09-RAG/milvus.md) | Web page | github.com/nadeem-majeedch |
+| [13 Advanced RAG Patterns Wiloak](https://github.com/PatrickWiloak/ai-zero-to-hero/blob/main/build/patterns/advanced-rag-patterns.md) | Web page | github.com/PatrickWiloak |
+
+### LLMOps, evals and security
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Cost Latency Control Wiloak](https://github.com/PatrickWiloak/ai-zero-to-hero/blob/main/build/patterns/cost-and-latency-control.md) | Web page | github.com/PatrickWiloak |
+| [Guardrails Architecture Wiloak](https://github.com/PatrickWiloak/ai-zero-to-hero/blob/main/build/patterns/guardrails-architecture.md) | Web page | github.com/PatrickWiloak |
+| [LLM App Architecture Wiloak](https://github.com/PatrickWiloak/ai-zero-to-hero/blob/main/build/patterns/llm-app-architecture.md) | Web page | github.com/PatrickWiloak |
+| [LLMOps Observability Wiloak](https://github.com/PatrickWiloak/ai-zero-to-hero/blob/main/build/patterns/llmops-observability.md) | Web page | github.com/PatrickWiloak |
+| [NIST AI RMF One Pager](https://www.nist.gov/system/files/documents/2024/10/07/09-24-about-the-ai-rmf-for-distro-9-25_508-edit.pdf) | PDF | nist.gov |
+| [OWASP AI Security Solutions Cheat Sheet](https://genai.owasp.org/download/44415/) | PDF | genai.owasp.org |
+| [OWASP GenAI Red Teaming Guide](https://genai.owasp.org/download/44859/) | PDF | genai.owasp.org |
+| [OWASP Top 10 LLM Applications 2026](https://genai.owasp.org/download/56857/) | PDF | genai.owasp.org |
+
+### Interview Q&A
+
+| Sheet | Format | Source |
+|---|---|---|
+| [AI Engineering Interview Questions amitshekhar](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions/blob/main/README.md) | Web page | github.com/amitshekhariitbhu |
+| [RAG Interview Questions ather](https://github.com/ather-techie/rag-interview-system/blob/main/README.md) | Web page | github.com/ather-techie |
+
+### Interview guide: Landed AI engineer
+
+| Sheet | Format | Source |
+|---|---|---|
+| [01 LLM Fundamentals](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/content/01-llm-fundamentals.md) | Web page | github.com/landedjobs |
+| [02 RAG](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/content/02-rag.md) | Web page | github.com/landedjobs |
+| [03 Agents and Tool Use](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/content/03-agents-and-tool-use.md) | Web page | github.com/landedjobs |
+| [04 Evals and LLM as Judge](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/content/04-evals-and-llm-as-judge.md) | Web page | github.com/landedjobs |
+| [05 LLMops Cost Latency](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/content/05-llmops-cost-latency.md) | Web page | github.com/landedjobs |
+| [06 Fine Tuning and Inference](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/content/06-fine-tuning-and-inference.md) | Web page | github.com/landedjobs |
+| [07 ML and LLM System Design](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/content/07-ml-and-llm-system-design.md) | Web page | github.com/landedjobs |
+| [08 Prompt Engineering and Structured Output](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/content/08-prompt-engineering-and-structured-output.md) | Web page | github.com/landedjobs |
+| [09 Security and Guardrails](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/content/09-security-and-guardrails.md) | Web page | github.com/landedjobs |
+| [10 AI Assisted Coding Round](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/content/10-ai-assisted-coding-round.md) | Web page | github.com/landedjobs |
+| [11 Take Homes and Work Trials](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/content/11-take-homes-and-work-trials.md) | Web page | github.com/landedjobs |
+
+### Papers: foundations and architecture
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Chinchilla Compute Optimal 2022](https://arxiv.org/abs/2203.15556) | PDF | arxiv.org |
+| [FlashAttention 2022](https://arxiv.org/abs/2205.14135) | PDF | arxiv.org |
+| [GQA 2023](https://arxiv.org/abs/2305.13245) | PDF | arxiv.org |
+| [LLaMA 2023](https://arxiv.org/abs/2302.13971) | PDF | arxiv.org |
+| [RoPE RoFormer 2021](https://arxiv.org/abs/2104.09864) | PDF | arxiv.org |
+| [Scaling Laws Kaplan 2020](https://arxiv.org/abs/2001.08361) | PDF | arxiv.org |
+| [Survey Comprehensive Overview LLMs 2023](https://arxiv.org/abs/2307.06435) | PDF | arxiv.org |
+| [Survey LLMs Zhao 2023](https://arxiv.org/abs/2303.18223) | PDF | arxiv.org |
+| [Transformer Attention Is All You Need 2017](https://arxiv.org/abs/1706.03762) | PDF | arxiv.org |
+
+### Papers: fine-tuning and alignment
+
+| Sheet | Format | Source |
+|---|---|---|
+| [DPO 2023](https://arxiv.org/abs/2305.18290) | PDF | arxiv.org |
+| [InstructGPT RLHF 2022](https://arxiv.org/abs/2203.02155) | PDF | arxiv.org |
+| [LoRA 2021](https://arxiv.org/abs/2106.09685) | PDF | arxiv.org |
+| [QLoRA 2023](https://arxiv.org/abs/2305.14314) | PDF | arxiv.org |
+| [Survey PEFT 2024](https://arxiv.org/abs/2403.14608) | PDF | arxiv.org |
+| [Survey RL for LLMs 2025](https://arxiv.org/abs/2507.04136) | PDF | arxiv.org |
+
+### Papers: reasoning, MoE, multimodal
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Chain of Thought 2022](https://arxiv.org/abs/2201.11903) | PDF | arxiv.org |
+| [DeepSeek R1 GRPO 2025](https://arxiv.org/abs/2501.12948) | PDF | arxiv.org |
+| [Mixtral of Experts 2024](https://arxiv.org/abs/2401.04088) | PDF | arxiv.org |
+| [Survey Mixture of Experts 2024](https://arxiv.org/abs/2407.06204) | PDF | arxiv.org |
+| [Survey Multimodal LLMs 2023](https://arxiv.org/abs/2306.13549) | PDF | arxiv.org |
+| [Survey Test Time Compute 2025](https://arxiv.org/abs/2501.02497) | PDF | arxiv.org |
+
+### Papers: inference and serving
+
+| Sheet | Format | Source |
+|---|---|---|
+| [AWQ 2023](https://arxiv.org/abs/2306.00978) | PDF | arxiv.org |
+| [GPTQ 2022](https://arxiv.org/abs/2210.17323) | PDF | arxiv.org |
+| [Speculative Decoding 2022](https://arxiv.org/abs/2211.17192) | PDF | arxiv.org |
+| [Survey Efficient Inference 2024](https://arxiv.org/abs/2404.14294) | PDF | arxiv.org |
+| [vLLM PagedAttention 2023](https://arxiv.org/abs/2309.06180) | PDF | arxiv.org |
+
+### Papers: RAG and long context
+
+| Sheet | Format | Source |
+|---|---|---|
+| [GraphRAG 2024](https://arxiv.org/abs/2404.16130) | PDF | arxiv.org |
+| [Lost in the Middle 2023](https://arxiv.org/abs/2307.03172) | PDF | arxiv.org |
+| [RAG Lewis 2020](https://arxiv.org/abs/2005.11401) | PDF | arxiv.org |
+| [Survey RAG Gao 2023](https://arxiv.org/abs/2312.10997) | PDF | arxiv.org |
+
+### Papers: evaluation
+
+| Sheet | Format | Source |
+|---|---|---|
+| [MT Bench Judging LLM as a Judge 2023](https://arxiv.org/abs/2306.05685) | PDF | arxiv.org |
+| [RAGAS 2023](https://arxiv.org/abs/2309.15217) | PDF | arxiv.org |
+| [Survey LLM as a Judge 2024](https://arxiv.org/abs/2411.15594) | PDF | arxiv.org |
+| [Survey RAG Evaluation 2025](https://arxiv.org/abs/2504.14891) | PDF | arxiv.org |
 
 ## 07 MLOps and ML system design
 
@@ -327,5 +481,84 @@ By Afshine and Shervine Amidi (MIT licence). The four *super* cheatsheets are th
 ## 11 AI engineering cheat sheets
 
 156 one-topic sheets (LLM internals, serving, RAG, agents, CV, MLOps) from [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) (MIT). See the annotated [index](ai-engineering-cheatsheets.md), where ★ marks the 57 interview-core sheets.
+
+## 12 Agentic AI
+
+### Cheatsheets
+
+| Sheet | Format | Source |
+|---|---|---|
+| [00 LangGraph Cheat Sheet BrainUpgrade](https://brainupgrade-in.github.io/assets/pdfs/langgraph-cheat-sheet.pdf) | PDF | brainupgrade-in.github.io |
+| [01 AI Agents Overview nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/10-AI-Agents/ai-agents.md) | Web page | github.com/nadeem-majeedch |
+| [02 Tools nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/10-AI-Agents/tools.md) | Web page | github.com/nadeem-majeedch |
+| [03 Tool Calling nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/10-AI-Agents/tool-calling.md) | Web page | github.com/nadeem-majeedch |
+| [04 Planning nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/10-AI-Agents/planning.md) | Web page | github.com/nadeem-majeedch |
+| [05 Memory nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/10-AI-Agents/memory.md) | Web page | github.com/nadeem-majeedch |
+| [06 Routing nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/10-AI-Agents/routing.md) | Web page | github.com/nadeem-majeedch |
+| [07 Multi Agent Systems nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/10-AI-Agents/multi-agent-systems.md) | Web page | github.com/nadeem-majeedch |
+| [08 Agent Evaluation nadeem](https://github.com/nadeem-majeedch/Data-Science-AI-Cheat-Sheets/blob/main/10-AI-Agents/agent-evaluation.md) | Web page | github.com/nadeem-majeedch |
+| [09 Agent Architectures Wiloak](https://github.com/PatrickWiloak/ai-zero-to-hero/blob/main/build/patterns/agent-architectures.md) | Web page | github.com/PatrickWiloak |
+| [10 Multi Agent Orchestration Wiloak](https://github.com/PatrickWiloak/ai-zero-to-hero/blob/main/build/patterns/multi-agent-orchestration.md) | Web page | github.com/PatrickWiloak |
+
+### Guides and deep dives
+
+| Sheet | Format | Source |
+|---|---|---|
+| [00 12 Factor Agents humanlayer](https://github.com/humanlayer/12-factor-agents/blob/main/README.md) | Web page | github.com/humanlayer |
+| [00 OpenAI Practical Guide to Building Agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf) | PDF | cdn.openai.com |
+| [00 OWASP Top 10 Agentic Applications](https://genai.owasp.org/download/52117/) | PDF | genai.owasp.org |
+| [01 Agent Foundations](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/agent_foundations_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [02 Multi Agent Long Horizon](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/multi_agent_long_horizon_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [03 Self Evolving Agents](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/self_evolving_agents_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [04 Agentic RL](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/agentic_rl_tutorial_en.md) | Web page | github.com/wanshuiyin |
+
+### Interview Q&A
+
+| Sheet | Format | Source |
+|---|---|---|
+| [01 GenAI Agentic Basics graj9113](https://github.com/graj9113/Agentic-AI-Interview-Questions/blob/main/basics_generative_agentic_ai.md) | Web page | github.com/graj9113 |
+| [02 Agentic Design Patterns graj9113](https://github.com/graj9113/Agentic-AI-Interview-Questions/blob/main/agentic_ai_design_patterns.md) | Web page | github.com/graj9113 |
+| [03 MCP graj9113](https://github.com/graj9113/Agentic-AI-Interview-Questions/blob/main/mcp_interview_questions.md) | Web page | github.com/graj9113 |
+| [04 LangChain graj9113](https://github.com/graj9113/Agentic-AI-Interview-Questions/blob/main/langchain_interview_questions.md) | Web page | github.com/graj9113 |
+| [05 LangGraph graj9113](https://github.com/graj9113/Agentic-AI-Interview-Questions/blob/main/langgraph_interview_questions.md) | Web page | github.com/graj9113 |
+| [06 CrewAI graj9113](https://github.com/graj9113/Agentic-AI-Interview-Questions/blob/main/crewai_interview_questions.md) | Web page | github.com/graj9113 |
+| [07 RAG with LangChain graj9113](https://github.com/graj9113/Agentic-AI-Interview-Questions/blob/main/rag_with_langchain.md) | Web page | github.com/graj9113 |
+| [08 RAG GraphRAG graj9113](https://github.com/graj9113/Agentic-AI-Interview-Questions/blob/main/rag_graphrag_plain_python.md) | Web page | github.com/graj9113 |
+
+### Papers: reasoning, planning, tools
+
+| Sheet | Format | Source |
+|---|---|---|
+| [ReAct 2022](https://arxiv.org/abs/2210.03629) | PDF | arxiv.org |
+| [Reflexion 2023](https://arxiv.org/abs/2303.11366) | PDF | arxiv.org |
+| [Toolformer 2023](https://arxiv.org/abs/2302.04761) | PDF | arxiv.org |
+| [Tree of Thoughts 2023](https://arxiv.org/abs/2305.10601) | PDF | arxiv.org |
+
+### Papers: memory
+
+| Sheet | Format | Source |
+|---|---|---|
+| [CoALA Cognitive Architectures 2023](https://arxiv.org/abs/2309.02427) | PDF | arxiv.org |
+| [Generative Agents 2023](https://arxiv.org/abs/2304.03442) | PDF | arxiv.org |
+| [Mem0 2025](https://arxiv.org/abs/2504.19413) | PDF | arxiv.org |
+| [MemGPT 2023](https://arxiv.org/abs/2310.08560) | PDF | arxiv.org |
+| [Survey Agent Memory 2024](https://arxiv.org/abs/2404.13501) | PDF | arxiv.org |
+| [Zep Temporal Knowledge Graph 2025](https://arxiv.org/abs/2501.13956) | PDF | arxiv.org |
+
+### Papers: agents and multi-agent
+
+| Sheet | Format | Source |
+|---|---|---|
+| [AutoGen 2023](https://arxiv.org/abs/2308.08155) | PDF | arxiv.org |
+| [Survey LLM Agents Wang 2023](https://arxiv.org/abs/2308.11432) | PDF | arxiv.org |
+| [Survey Multi Agent 2024](https://arxiv.org/abs/2402.01680) | PDF | arxiv.org |
+
+### Papers: harnesses and benchmarks
+
+| Sheet | Format | Source |
+|---|---|---|
+| [SWE agent Agent Computer Interface 2024](https://arxiv.org/abs/2405.15793) | PDF | arxiv.org |
+| [SWE bench 2023](https://arxiv.org/abs/2310.06770) | PDF | arxiv.org |
+| [tau bench 2024](https://arxiv.org/abs/2406.12045) | PDF | arxiv.org |
 
 Also see the [online references](online-references.md): web-only pages such as the OWASP LLM Top 10 and transformer memory math.

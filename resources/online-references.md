@@ -60,3 +60,64 @@ Explainers for modern CV (detection, DETR, RTM, SAM, ViTs, DINO, JEPA, VLMs, 3D 
 | Quantization | [ONNX Runtime quantization](https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html) | Static vs dynamic INT8, calibration and accuracy debugging | W4 D23 |
 | Video pipelines | [NVIDIA DeepStream overview](https://docs.nvidia.com/deepstream/text/DS_Overview) | Multi-stream video analytics pipeline on Jetson/GPU | W4 D23 |
 | Large papers (linked only, >30 MB) | [DINO](https://arxiv.org/abs/2104.14294) · [DiT](https://arxiv.org/abs/2212.09748) · [SAM 3](https://arxiv.org/abs/2511.16719) · [Depth Anything V2](https://arxiv.org/abs/2406.09414) · [3D Gaussian Splatting](https://arxiv.org/abs/2308.04079) | Too large to keep a copy | As needed |
+
+## LLM and agentic AI deep dive
+
+Official guides, specs and explainers for LLM internals, RAG, agents, orchestration, harnesses, memory, evals and security. The matching cheatsheets and papers are linked in the cheatsheet library ([06 NLP and LLMs](cheatsheet-library.md#06-nlp-and-llms), [12 Agentic AI](cheatsheet-library.md#12-agentic-ai)); the [LLMs and agents cheatsheet](../guides/llms-and-agents.md) summarises them. Verified reachable in Dec 2026.
+
+| Topic | Reference | Why it's here | Use on |
+|---|---|---|---|
+| Transformer | [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) | Attention, multi-head and encoder-decoder flow, step by step in pictures | D15 |
+| Decoder-only LLMs | [The Illustrated GPT-2](https://jalammar.github.io/illustrated-gpt2/) | Masked self-attention and token-by-token generation | D15 |
+| Transformer, interactive | [LLM visualisation (bbycroft)](https://bbycroft.net/llm) | 3D walk-through of every matrix multiply in a small GPT | D15 |
+| Transformer variants | [Lil'Log: the transformer family v2](https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/) | Positional encodings, efficient attention, long context in one survey | D15 |
+| Inference math | [Transformer inference arithmetic](https://kipp.ly/p/transformer-inference-arithmetic) | KV-cache size, FLOPs, memory- vs compute-bound: the numbers interviewers ask for | D15, D24 |
+| Decoding | [Hugging Face: how to generate](https://huggingface.co/blog/how-to-generate) | Greedy, beam, top-k, top-p and temperature compared | D16 |
+| Mixture of experts | [Hugging Face: MoE explained](https://huggingface.co/blog/moe) | Routing, load balancing, capacity factor, Mixtral | D16 |
+| Mixture of experts, visual | [A visual guide to MoE](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts) | 50+ diagrams of routers and expert layers | D16 |
+| Prompting | [Prompt Engineering Guide](https://www.promptingguide.ai/) | Every prompting technique with examples (CoT, self-consistency, ReAct) | D17 |
+| Function calling | [OpenAI: function calling](https://developers.openai.com/api/docs/guides/function-calling) | Tool schemas, parallel calls, strict structured output | D17 |
+| Quantization | [A visual guide to quantization](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization) | FP16/INT8/INT4, GPTQ, AWQ, GGUF in pictures | D19 |
+| Serving | [vLLM and PagedAttention](https://vllm.ai/blog/2023-06-20-vllm) | Why paging the KV cache gives large throughput gains | D20, D24 |
+| Hybrid retrieval | [Weaviate: hybrid search explained](https://weaviate.io/blog/hybrid-search-explained) | BM25 + dense fusion (RRF) with diagrams | D18 |
+| Contextual retrieval | [Anthropic: contextual retrieval](https://www.anthropic.com/research/contextual-retrieval) | Chunk context, hybrid search and reranking with measured gains | D18 |
+| GraphRAG | [Microsoft Research: GraphRAG](https://www.microsoft.com/en-us/research/blog/graphrag-unlocking-llm-discovery-on-narrative-private-data/) | When a knowledge graph beats plain vector RAG | D18 |
+| LLM system patterns | [Eugene Yan: patterns for LLM systems](https://eugeneyan.com/writing/llm-patterns/) | Evals, RAG, fine-tuning, caching, guardrails, feedback: the system-design vocabulary | D20, D24 |
+| Agent design | [Anthropic: building effective agents](https://www.anthropic.com/research/building-effective-agents) | Workflows vs agents; prompt chaining, routing, orchestrator-workers, evaluator-optimizer | D20 |
+| Agent overview | [Lil'Log: LLM-powered autonomous agents](https://lilianweng.github.io/posts/2023-06-23-agent/) | Planning, memory and tool use: the classic map of the field | D20 |
+| Agent overview | [Chip Huyen: agents](https://huyenchip.com/2025/01/07/agents.html) | Tools, planning, failure modes and evaluation of agents | D20 |
+| Agents, visual | [A visual guide to LLM agents](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-llm-agents) | Memory, tools, ReAct, reflection and multi-agent drawn out | D20 |
+| Agent whitepaper | [Google: agents whitepaper (Kaggle)](https://www.kaggle.com/whitepaper-agents) | Models, tools and orchestration layer; extensions vs functions vs data stores | D20 |
+| Agent course | [Hugging Face agents course](https://huggingface.co/learn/agents-course/unit0/introduction) | Free hands-on course: smolagents, LangGraph, LlamaIndex | D20 |
+| Agent course | [Microsoft: AI agents for beginners](https://github.com/microsoft/ai-agents-for-beginners) | Lessons on design patterns, tool use, agentic RAG, multi-agent | D20 |
+| Agent code | [GenAI agents (NirDiamant)](https://github.com/NirDiamant/GenAI_Agents) | Runnable notebooks for dozens of agent patterns | D20 |
+| Tool design | [Anthropic: writing tools for agents](https://www.anthropic.com/research/writing-tools-for-agents) | How to name, scope and evaluate tools so agents use them well | D20 |
+| Context engineering | [Anthropic: effective context engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) | Compaction, note-taking, sub-agents and just-in-time retrieval | D20 |
+| Context engineering | [Manus: lessons from building Manus](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus) | KV-cache hit rate, masking tools, file system as memory | D20 |
+| Harness | [Anthropic: harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) | Initialiser and coding agents, progress files, incremental work across context windows | D20 |
+| Harness and sandboxing | [Anthropic: Claude Code sandboxing](https://www.anthropic.com/research/claude-code-sandboxing) | File-system and network isolation for agents that run code | D20 |
+| Production agents | [12-factor agents](https://github.com/humanlayer/12-factor-agents) | Own your prompts, context window and control flow; small focused agents | D20, D24 |
+| Multi-agent | [Anthropic: multi-agent research system](https://www.anthropic.com/research/multi-agent-research-system) | Orchestrator-worker design, token cost and evaluation lessons | D20 |
+| Multi-agent, counterpoint | [Cognition: don't build multi-agents](https://cognition.com/blog/dont-build-multi-agents) | Why shared context beats parallel sub-agents for many tasks | D20 |
+| MCP | [Model Context Protocol: architecture](https://modelcontextprotocol.io/docs/learn/architecture) | Hosts, clients, servers; tools, resources and prompts | D20 |
+| A2A | [Agent2Agent protocol: key concepts](https://a2a-protocol.org/latest/topics/key-concepts/) | Agent cards, tasks and messages between agents; how it complements MCP | D20 |
+| Orchestration framework | [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview) | Stateful graphs, checkpointing, durable execution | D20 |
+| Human in the loop | [LangGraph: interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts) | Pausing for approval and resuming a graph | D20 |
+| Memory | [LangChain: memory concepts](https://docs.langchain.com/oss/python/concepts/memory) | Short- vs long-term; semantic, episodic and procedural memory | D20 |
+| Memory | [LangMem](https://langchain-ai.github.io/langmem/) | Extracting, consolidating and searching long-term memories | D20 |
+| Memory | [Mem0 docs](https://docs.mem0.ai/introduction) | Production memory layer: add, search, update, graph memory | D20 |
+| Agent SDKs | [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) | Agents, handoffs, guardrails and tracing primitives | D20 |
+| Agent SDKs | [Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview) | The Claude Code harness as a library: tools, permissions, sub-agents | D20 |
+| Multi-agent frameworks | [CrewAI docs](https://docs.crewai.com/) | Role-based crews and flows | D20 |
+| Multi-agent frameworks | [AutoGen](https://microsoft.github.io/autogen/stable/) | Conversational multi-agent patterns from Microsoft | D20 |
+| Evals | [Hamel Husain: LLM evals FAQ](https://hamel.dev/blog/posts/evals-faq/) | Error analysis first, binary judges, how many examples you need | D20, D24 |
+| Eval metrics | [DeepEval metrics](https://deepeval.com/docs/metrics-introduction) | Faithfulness, answer relevancy, G-Eval, agent task completion | D20 |
+| Agent benchmark | [SWE-bench](https://www.swebench.com/) | The standard coding-agent leaderboard and its variants | D20 |
+| Observability | [LangSmith observability](https://docs.langchain.com/langsmith/observability) | Tracing, datasets and online evals | D23 |
+| Observability | [Langfuse docs](https://langfuse.com/docs) | Open-source tracing, prompt management and evals | D23 |
+| Observability | [Arize Phoenix](https://arize.com/docs/phoenix) | Open-source tracing and evals built on OpenTelemetry | D23 |
+| Prompt injection | [OWASP: LLM prompt injection prevention](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html) | Direct and indirect injection with concrete defences | D20, D24 |
+| Prompt injection | [Anthropic: prompt injection defences](https://www.anthropic.com/research/prompt-injection-defenses) | How browser and computer-use agents are hardened | D20 |
+| Agent security | [OWASP: AI agent security cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) | Least privilege for tools, memory poisoning, human approval | D20, D24 |
+| RAG security | [OWASP: RAG security cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html) | Access control on retrieval, poisoning, data leakage | D24 |
+| Model ops security | [OWASP: secure AI model ops](https://cheatsheetseries.owasp.org/cheatsheets/Secure_AI_Model_Ops_Cheat_Sheet.html) | Supply chain, model storage and deployment controls | D23 |

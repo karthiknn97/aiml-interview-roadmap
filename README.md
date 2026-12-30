@@ -6,7 +6,7 @@ A free, structured plan for **Applied AI / ML Engineer** interviews: a day-by-da
 [![Content: CC BY-SA 4.0](https://img.shields.io/badge/content-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE-CODE)
 
-**Covers:** math for AI · classical ML · deep learning · computer vision (incl. automotive perception) · NLP & LLMs · RAG, agents & evals · MLOps & ML system design · DSA / ML coding · behavioral
+**Covers:** math for AI · classical ML · deep learning · computer vision (incl. automotive perception) · NLP & LLMs · RAG, agents, orchestration, memory & evals · MLOps & ML system design · DSA / ML coding · behavioral
 
 ## What's inside
 
@@ -18,8 +18,9 @@ A free, structured plan for **Applied AI / ML Engineer** interviews: a day-by-da
 | 🃏 | [**Flashcards**](flashcards/README.md): the definitions you must say fluently, in 7 decks | 164 cards |
 | 🎬 | [**Visual guides**](guides/visual-guides.md): a verified animation or interactive explainer for every day, plus the must-draw whiteboard diagrams | 28 days + 25 diagrams |
 | 👁️ | [**Modern computer vision cheatsheet**](guides/modern-computer-vision.md): backbones, ViT/Swin, YOLO, the DETR family, RTMDet/RTMPose, SAM 1–3, DINO/MAE/JEPA, CLIP/VLMs, BEV/3D and deployment, plus quick-fire answers | 12 sections |
+| 🤖 | [**LLMs and agents cheatsheet**](guides/llms-and-agents.md): transformer internals, numbers to know, LoRA/DPO/GRPO, serving, RAG, evals, agent patterns, MCP/A2A, orchestration, harnesses, context engineering, memory and security, plus quick-fire answers | 15 sections |
 | 🧪 | [**Notebooks**](notebooks/README.md): weekly from-scratch exercises with asserts, plus solutions | 4 + 4 |
-| 📚 | [**Cheatsheet library**](resources/cheatsheet-library.md): Stanford/MIT cheatsheets and ~300 open sheets, grouped by topic and linked to the original source | ~300 links |
+| 📚 | [**Cheatsheet library**](resources/cheatsheet-library.md): Stanford/MIT cheatsheets plus ~330 open sheets and key papers, grouped by topic and linked to the original source | ~330 links |
 | 📅 | [**Calendar**](calendar/study-plan.ics): import the whole plan into Outlook, Google or Apple Calendar | 28 events |
 | 📝 | [**Gap log template**](templates/gap-log.md): track what you fumble and re-test it | |
 
@@ -54,7 +55,7 @@ The scripts need only Python 3.9+ (standard library). The notebooks need `pip in
 roadmap/            4-week crash plan and 20-week extended plan
 interview-gems/     8 topic files of interview questions + anki/ exports
 flashcards/         7 flashcard decks + anki/ exports
-guides/             visual-first guide and the modern computer vision cheatsheet
+guides/             visual-first guide, modern computer vision and LLMs-and-agents cheatsheets
 notebooks/          weekly starter notebooks + solutions/
 resources/          cheatsheet library, AI-engineering cheat-sheet index, online references
 templates/          gap log
