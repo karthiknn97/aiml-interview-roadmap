@@ -178,6 +178,8 @@ Training is usually done in stages: (1) align the connector on caption pairs wit
 
 📄 [DDPM](https://arxiv.org/abs/2006.11239) · [Latent diffusion](https://arxiv.org/abs/2112.10752) · [DiT](https://arxiv.org/abs/2212.09748) · [Flow matching guide](https://arxiv.org/abs/2412.06264)
 
+**Go deeper:** the [generative models and world models](../resources/cheatsheet-library.md#generative-models-and-world-models-aris-deep-dives) sheets cover VAE/VQGAN, diffusion, flow matching, distillation, post-training, image/video/3D generation and world models, each opening with a TL;DR.
+
 ## 10. 3D, video and driving
 
 | Topic | Key idea |

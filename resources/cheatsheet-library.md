@@ -254,6 +254,21 @@ By Afshine and Shervine Amidi (MIT licence). The four *super* cheatsheets are th
 |---|---|---|
 | [VideoMAE 2022](https://arxiv.org/abs/2203.12602) | PDF | arxiv.org |
 
+### Generative models and world models (ARIS deep dives)
+
+| Sheet | Format | Source |
+|---|---|---|
+| [01 VAE VQVAE VQGAN](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/vae_vqvae_vqgan_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [02 Diffusion Foundations](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/diffusion_foundations_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [03 Flow Matching](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/flow_matching_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [04 Diffusion Distillation](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/diffusion_distillation_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [05 Diffusion Post Training](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/diffusion_post_training_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [06 Modern Diffusion Post Training](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/modern_diffusion_post_training_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [07 Image Generation Systems](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/image_generation_systems_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [08 Video Generation](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/video_generation_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [09 3D Generation](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/3d_generation_tutorial_en.md) | Web page | github.com/wanshuiyin |
+| [10 World Models](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/world_models_tutorial_en.md) | Web page | github.com/wanshuiyin |
+
 ## 06 NLP and LLMs
 
 ### Cheatsheets

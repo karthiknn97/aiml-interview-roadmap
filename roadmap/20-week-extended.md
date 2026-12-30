@@ -85,7 +85,7 @@ The weekly rhythm is: read the cheatsheet → watch or read one deeper source �
 
 ### Week 10 · Detection, segmentation, modern vision
 - **Topics:** IoU, NMS, anchors, one-stage vs two-stage detectors (YOLO, Faster R-CNN, DETR), mAP; semantic/instance segmentation (U-Net, Mask R-CNN, SAM); ViT, CLIP, diffusion (DDPM, latent diffusion), VLMs.
-- **Read:** the detection sections of the CS230 CNN sheet and of [ML_cheatsheets.pdf](https://aqeel-anwar.com), [cheatsheet-diffusion-large-vision-models.pdf](https://github.com/afshinea/stanford-cme-296-diffusion-large-vision-models/blob/main/en/cheatsheet-diffusion-large-vision-models.pdf).
+- **Read:** the detection sections of the CS230 CNN sheet and of [ML_cheatsheets.pdf](https://aqeel-anwar.com), [cheatsheet-diffusion-large-vision-models.pdf](https://github.com/afshinea/stanford-cme-296-diffusion-large-vision-models/blob/main/en/cheatsheet-diffusion-large-vision-models.pdf). Generative deep dives (each opens with a TL;DR): [diffusion foundations](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/diffusion_foundations_tutorial_en.md), [flow matching](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/flow_matching_tutorial_en.md); optional: [world models](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/world_models_tutorial_en.md).
 - **Build:** train YOLO (Ultralytics) on a custom dataset and export it to ONNX. Run zero-shot classification with CLIP.
 
 ## Phase 5 — NLP & Transformers (Weeks 11–12)
