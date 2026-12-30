@@ -1,0 +1,22 @@
+name: Correction
+description: Something is wrong, unclear or outdated.
+labels: ["correction"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: File and gem/card ID, e.g. interview-gems/05-nlp-llm-fundamentals.md, L-34
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix and source
+      description: Please link a source (paper, docs, reputable blog).

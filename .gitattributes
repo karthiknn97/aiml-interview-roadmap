@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.ics text eol=crlf
+*.ipynb text eol=lf linguist-documentation
+*.tsv text eol=lf

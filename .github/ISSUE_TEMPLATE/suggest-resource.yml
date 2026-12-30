@@ -1,0 +1,29 @@
+name: Suggest a resource or question
+description: An open cheatsheet, visual explainer or high-signal interview question.
+labels: ["suggestion"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options:
+        - Cheatsheet
+        - Visual explainer
+        - Interview question (gem)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+  - type: input
+    id: topic
+    attributes:
+      label: Topic / roadmap day
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it beats what is already linked
+    validations:
+      required: true

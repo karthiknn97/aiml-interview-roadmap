@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"   # weekly external link check
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Relative links, anchors and leak guard
+        run: python scripts/check_repo.py
+      - name: Anki exports are up to date
+        run: |
+          python scripts/make_anki.py
+          git diff --exit-code -- flashcards/anki interview-gems/anki || (echo "::error::Run 'python scripts/make_anki.py' and commit the result." && exit 1)
+      - name: Calendar builds
+        run: python scripts/make_calendar.py --out /tmp/study-plan.ics
+
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: External link check (report only)
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-retries 2 --timeout 30
+            --accept 200,206,403,429
+            --exclude-path calendar
+            './**/*.md'
+          fail: false
+          jobSummary: true

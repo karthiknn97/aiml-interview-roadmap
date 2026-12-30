@@ -1,0 +1,614 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AIML Crash Course//Study Plan//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aiml-crash-d1-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270104T190000
+DTEND:20270104T200000
+SUMMARY:AI/ML W1 D1 - Linear algebra
+DESCRIPTION:Topic: Linear algebra: eigen-decomposition\, SVD\, PCA\, low-r
+ ank\, condition number\nRead: refresher-algebra-calculus.pdf\, CS229-Line
+ ar-Algebra-Review.pdf\nDSA: Two Sum\, Group Anagrams\nVisual first: Eigen
+ vectors explained visually <https://setosa.io/ev/eigenvectors-and-eigenva
+ lues/> + PCA explained visually <https://setosa.io/ev/principal-component
+ -analysis/> 10m\nInterview gems: M-01–07 · MUST: M-01\, M-02\, M-06\n\
+ nLoop: DSA first (timeboxed) -> visual primer + sketch from memory (guide
+ s/visual-guides.md) -> cheatsheet formulas -> must-do gems out loud (inte
+ rview-gems/) -> log gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d2-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270105T190000
+DTEND:20270105T200000
+SUMMARY:AI/ML W1 D2 - Matrix calculus & optimization
+DESCRIPTION:Topic: Matrix calculus & optimization: gradients/Jacobians\, c
+ onvexity\, GD/momentum/Adam\, LR schedules\nRead: Matrix-Calculus-for-Dee
+ p-Learning.pdf\, CS229-Convex-Optimization-Review.pdf\, optimizers sheet\
+ nDSA: Top K Frequent Elements\nVisual first: Distill\, Why Momentum Reall
+ y Works <https://distill.pub/2017/momentum/> (drag α and β) 10m\nInterv
+ iew gems: M-08–21 · MUST: M-08\, M-10\, M-19\, M-21\n\nLoop: DSA first
+  (timeboxed) -> visual primer + sketch from memory (guides/visual-guides.
+ md) -> cheatsheet formulas -> must-do gems out loud (interview-gems/) -> 
+ log gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d3-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270106T190000
+DTEND:20270106T200000
+SUMMARY:AI/ML W1 D3 - Probability
+DESCRIPTION:Topic: Probability: Bayes\, distributions\, MLE vs MAP\, entro
+ py\, cross-entropy\, KL\nRead: cheatsheet-probability.pdf\, Stat110 sheet
+ \, info theory & numerics\nDSA: 3Sum\nVisual first: Colah\, Visual Inform
+ ation Theory <https://colah.github.io/posts/2015-09-Visual-Information/> 
+ (entropy\, cross-entropy\, KL as areas) 12m\nInterview gems: M-22–30\, 
+ M-39–42 · MUST: M-22\, M-23\, M-25\, M-40\n\nLoop: DSA first (timeboxe
+ d) -> visual primer + sketch from memory (guides/visual-guides.md) -> che
+ atsheet formulas -> must-do gems out loud (interview-gems/) -> log gaps i
+ n your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d4-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270107T190000
+DTEND:20270107T200000
+SUMMARY:AI/ML W1 D4 - Statistics
+DESCRIPTION:Topic: Statistics: CLT\, CIs\, hypothesis tests\, p-values\, p
+ ower\, A/B tests\, bootstrap\nRead: cheatsheet-statistics.pdf\, hypothesi
+ s tests & CIs\nDSA: Longest Substring Without Repeating Characters\nVisua
+ l first: Seeing Theory\, Frequentist inference <https://seeing-theory.bro
+ wn.edu/frequentist-inference/index.html> (CIs\, p-values) 10m\nInterview 
+ gems: M-31–38 · MUST: M-31\, M-32\, M-36\n\nLoop: DSA first (timeboxed
+ ) -> visual primer + sketch from memory (guides/visual-guides.md) -> chea
+ tsheet formulas -> must-do gems out loud (interview-gems/) -> log gaps in
+  your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d5-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270108T190000
+DTEND:20270108T200000
+SUMMARY:AI/ML W1 D5 - Supervised
+DESCRIPTION:Topic: Supervised: linear/logistic\, L1/L2\, SVM & kernels\, t
+ rees\, NB\, kNN\nRead: cheatsheet-supervised-learning.pdf\, Data-Science-
+ Cheatsheet\nDSA: Search in Rotated Sorted Array\nVisual first: MLU-Explai
+ n Logistic regression <https://mlu-explain.github.io/logistic-regression/
+ > + Decision tree <https://mlu-explain.github.io/decision-tree/> 10m\nInt
+ erview gems: C-01–12 · MUST: C-02\, C-04\, C-07\, C-12\n\nLoop: DSA fi
+ rst (timeboxed) -> visual primer + sketch from memory (guides/visual-guid
+ es.md) -> cheatsheet formulas -> must-do gems out loud (interview-gems/) 
+ -> log gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d6-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270109T100000
+DTEND:20270109T123000
+SUMMARY:AI/ML W1 D6 - Ensembles (bagging/RF/GBDT)\, unsupervised (k-means\
+ , GMM/E...
+DESCRIPTION:Topic: Ensembles (bagging/RF/GBDT)\, unsupervised (k-means\, G
+ MM/EM)\, metrics\, bias-variance. Build: W1 notebook\nRead: cheatsheet-un
+ supervised-learning.pdf\, tips-and-tricks\, ML_cheatsheets.pdf\, metrics 
+ sheet\nDSA: Valid Parentheses\nVisual first: MLU Bias-variance <https://m
+ lu-explain.github.io/bias-variance/> + Random forest <https://mlu-explain
+ .github.io/random-forest/> 10m\nInterview gems: C-13–18\, 22\, 23\, 27\
+ , 28\, 32 · MUST: C-13\, C-15\, C-16\, C-17\n\nLoop: DSA first (timeboxe
+ d) -> visual primer + sketch from memory (guides/visual-guides.md) -> che
+ atsheet formulas -> must-do gems out loud (interview-gems/) -> log gaps i
+ n your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d7-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270110T100000
+DTEND:20270110T123000
+SUMMARY:AI/ML W1 D7 - Feature engineering\, leakage\, imbalance\, calibrat
+ ion\, off...
+DESCRIPTION:Topic: Feature engineering\, leakage\, imbalance\, calibration
+ \, offline eval. Review: 01-math + 02-classical-ml flashcards\; 30-min se
+ lf-test\nRead: DMLS-05\, DMLS-06\, pandas study guide (MIT 15.003: merge\
+ , groupby\, window features)\, feature-eng & leakage\, advanced pandas\nD
+ SA: Daily Temperatures\, Min Stack\nVisual first: MLU ROC & AUC <https://
+ mlu-explain.github.io/roc-auc/> + Precision-recall <https://mlu-explain.g
+ ithub.io/precision-recall/> 10m\nInterview gems: C-19–21\, 24–26\, 29
+ –31\, 33–38 · MUST: C-19\, C-20\, C-24\, C-30\n\nLoop: DSA first (ti
+ meboxed) -> visual primer + sketch from memory (guides/visual-guides.md) 
+ -> cheatsheet formulas -> must-do gems out loud (interview-gems/) -> log 
+ gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d8-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270111T190000
+DTEND:20270111T200000
+SUMMARY:AI/ML W2 D8 - Backprop\, init\, BatchNorm/LayerNorm\, dropout\, ac
+ tivations...
+DESCRIPTION:Topic: Backprop\, init\, BatchNorm/LayerNorm\, dropout\, activ
+ ations\, vanishing/exploding gradients\nRead: cheatsheet-deep-learning.pd
+ f\, DL tips & tricks\nDSA: Reverse Linked List\, Merge Two Sorted Lists\n
+ Visual first: TensorFlow Playground <https://playground.tensorflow.org/> 
+ (try depth\, activation\, L2\; watch gradients die) 10m\nInterview gems: 
+ D-01–09\, 30–32 · MUST: D-02\, D-04\, D-06\, D-30\n\nLoop: DSA first
+  (timeboxed) -> visual primer + sketch from memory (guides/visual-guides.
+ md) -> cheatsheet formulas -> must-do gems out loud (interview-gems/) -> 
+ log gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d9-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270112T190000
+DTEND:20270112T200000
+SUMMARY:AI/ML W2 D9 - Training in practice
+DESCRIPTION:Topic: Training in practice: AdamW\, warmup/cosine\, mixed pre
+ cision\, grad clipping\, debugging loss curves\, PyTorch idioms\nRead: Py
+ Torch-Deep-Learning-DataCamp.pdf\, training sheet\, NN debugging\nDSA: LR
+ U Cache\nVisual first: Karpathy\, A Recipe for Training NNs <https://karp
+ athy.github.io/2019/04/25/recipe/> 12m\nInterview gems: D-10–29 · MUST
+ : D-10\, D-16\, D-17\, D-26\, D-27\n\nLoop: DSA first (timeboxed) -> visu
+ al primer + sketch from memory (guides/visual-guides.md) -> cheatsheet fo
+ rmulas -> must-do gems out loud (interview-gems/) -> log gaps in your gap
+  log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d10-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270113T190000
+DTEND:20270113T200000
+SUMMARY:AI/ML W2 D10 - CNNs
+DESCRIPTION:Topic: CNNs: conv arithmetic\, receptive field\, ResNet/Effici
+ entNet/MobileNet\, transfer learning\, augmentation\nRead: cheatsheet-con
+ volutional-neural-networks.pdf\nDSA: Invert Binary Tree\, Level Order Tra
+ versal\nVisual first: CNN Explainer <https://poloclub.github.io/cnn-expla
+ iner/> 10m\nInterview gems: V-01–03\, 12\, 13 · MUST: V-01\, V-03\, V-
+ 12\n\nLoop: DSA first (timeboxed) -> visual primer + sketch from memory (
+ guides/visual-guides.md) -> cheatsheet formulas -> must-do gems out loud 
+ (interview-gems/) -> log gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d11-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270114T190000
+DTEND:20270114T200000
+SUMMARY:AI/ML W2 D11 - Detection
+DESCRIPTION:Topic: Detection: IoU\, NMS\, anchors\, YOLO vs Faster R-CNN v
+ s DETR\, mAP\, focal loss\nRead: CS230 CNN sheet (detection)\, detection 
+ pages of ML_cheatsheets.pdf\, mAP/IoU metrics\, detection & segmentation\
+ nDSA: Validate BST\, Lowest Common Ancestor\nVisual first: LearnOpenCV\, 
+ mAP explained <https://learnopencv.com/mean-average-precision-map-object-
+ detection-model-evaluation-metric/> + IoU <https://learnopencv.com/inters
+ ection-over-union-iou-in-object-detection-and-segmentation/> 12m\nIntervi
+ ew gems: V-04–10 · MUST: V-05\, V-07\, V-08\, V-09\n\nLoop: DSA first 
+ (timeboxed) -> visual primer + sketch from memory (guides/visual-guides.m
+ d) -> cheatsheet formulas -> must-do gems out loud (interview-gems/) -> l
+ og gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d12-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270115T190000
+DTEND:20270115T200000
+SUMMARY:AI/ML W2 D12 - Segmentation (U-Net\, Mask R-CNN\, SAM)\, ViT\, CLI
+ P\, diffusi...
+DESCRIPTION:Topic: Segmentation (U-Net\, Mask R-CNN\, SAM)\, ViT\, CLIP\, 
+ diffusion essentials\nRead: cheatsheet-diffusion-large-vision-models.pdf\
+ , ViT\, CLIP/SSL\nDSA: Kth Largest Element (heap)\nVisual first: Jeremy J
+ ordan\, Semantic segmentation <https://www.jeremyjordan.me/semantic-segme
+ ntation/> (U-Net pictures) 10m\nInterview gems: V-11\, 14\, 15 + D-33–4
+ 0 · MUST: V-11\, V-14\, D-35\, D-37\n\nLoop: DSA first (timeboxed) -> vi
+ sual primer + sketch from memory (guides/visual-guides.md) -> cheatsheet 
+ formulas -> must-do gems out loud (interview-gems/) -> log gaps in your g
+ ap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d13-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270116T100000
+DTEND:20270116T123000
+SUMMARY:AI/ML W2 D13 - Automotive perception
+DESCRIPTION:Topic: Automotive perception: camera intrinsics/extrinsics\, c
+ alibration\, BEV\, 3D detection\, sensor fusion\, tracking (Kalman + Hung
+ arian)\, edge deployment (ONNX/TensorRT\, INT8). Build: W2 notebook\nRead
+ : CS231A camera models\, CS231A optimal estimation (Kalman)\, OpenCV-Pyth
+ on-v5.pdf\, micro Lie theory (SE(3))\, camera-IMU calibration\nDSA: Numbe
+ r of Islands\nVisual first: How a Kalman filter works\, in pictures <http
+ s://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/> 12m\nIntervie
+ w gems: V-16–30\, 33\, 34\, 36\, 37 · MUST: V-16\, V-22\, V-25\, V-28\
+ , V-33\, V-36\n\nLoop: DSA first (timeboxed) -> visual primer + sketch fr
+ om memory (guides/visual-guides.md) -> cheatsheet formulas -> must-do gem
+ s out loud (interview-gems/) -> log gaps in your gap log (templates/gap-l
+ og.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d14-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270117T100000
+DTEND:20270117T123000
+SUMMARY:AI/ML W2 D14 - RNN/LSTM → attention recap
+DESCRIPTION:Topic: RNN/LSTM → attention recap. Review: 03-deep-learning 
+ + 04-computer-vision flashcards\; self-test\nRead: cheatsheet-recurrent-n
+ eural-networks.pdf\nDSA: Course Schedule (topological sort)\nVisual first
+ : Colah\, Understanding LSTMs <https://colah.github.io/posts/2015-08-Unde
+ rstanding-LSTMs/> 10m\nInterview gems: V-38–40 + rapid-fire of 03/04 ·
+  MUST: V-38\, V-39\, V-40\n\nLoop: DSA first (timeboxed) -> visual primer
+  + sketch from memory (guides/visual-guides.md) -> cheatsheet formulas ->
+  must-do gems out loud (interview-gems/) -> log gaps in your gap log (tem
+ plates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d15-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270118T190000
+DTEND:20270118T200000
+SUMMARY:AI/ML W3 D15 - Tokenization (BPE)\, embeddings\, Transformer inter
+ nals
+DESCRIPTION:Topic: Tokenization (BPE)\, embeddings\, Transformer internals
+ : MHA\, RoPE\, KV cache\, O(n²) attention\, FlashAttention\nRead: CME 29
+ 5 sheet §1–2\, Handbook ch. 2–4\, tokenization\, attention variants\
+ , positional enc.\nDSA: Rotting Oranges\nVisual first: 3B1B Attention\, s
+ tep-by-step <https://www.youtube.com/watch?v=eMlx5fFNoYc> (26m\; 1.5× 
+ ≈ 17m)\nInterview gems: L-01–05\, 07–17 · MUST: L-01\, L-09\, L-11
+ \, L-12\, L-16\n\nLoop: DSA first (timeboxed) -> visual primer + sketch f
+ rom memory (guides/visual-guides.md) -> cheatsheet formulas -> must-do ge
+ ms out loud (interview-gems/) -> log gaps in your gap log (templates/gap-
+ log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d16-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270119T190000
+DTEND:20270119T200000
+SUMMARY:AI/ML W3 D16 - Pretraining objectives\, encoder/decoder families\,
+  scaling...
+DESCRIPTION:Topic: Pretraining objectives\, encoder/decoder families\, sca
+ ling laws\, MoE\, decoding (greedy/beam/top-k/top-p/temperature)\nRead: H
+ andbook ch. 5\, 15\, MoE\, scaling laws\nDSA: Subsets\, Combination Sum\n
+ Visual first: Illustrated GPT-2 <https://jalammar.github.io/illustrated-g
+ pt2/> 12m\nInterview gems: L-18–23\, 33–36\, 40\, 41 · MUST: L-18\, 
+ L-23\, L-33\, L-34\, L-36\n\nLoop: DSA first (timeboxed) -> visual primer
+  + sketch from memory (guides/visual-guides.md) -> cheatsheet formulas ->
+  must-do gems out loud (interview-gems/) -> log gaps in your gap log (tem
+ plates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d17-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270120T190000
+DTEND:20270120T200000
+SUMMARY:AI/ML W3 D17 - Prompting
+DESCRIPTION:Topic: Prompting: ICL\, CoT\, self-consistency\, structured ou
+ tput\, function calling\, hallucination mitigation\nRead: Handbook ch. 10
+ \, Large Language Model Cheat Sheet.pdf\, prompting\, structured outputs\
+ nDSA: Climbing Stairs\, House Robber\nVisual first: Karpathy\, Intro to L
+ LMs <https://www.youtube.com/watch?v=zjkBMFhNj_g> (first 20 min\, then co
+ mmute)\nInterview gems: L-06 + G-25\, G-26 · MUST: L-06\, G-25\, G-26\n\
+ nLoop: DSA first (timeboxed) -> visual primer + sketch from memory (guide
+ s/visual-guides.md) -> cheatsheet formulas -> must-do gems out loud (inte
+ rview-gems/) -> log gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d18-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270121T190000
+DTEND:20270121T200000
+SUMMARY:AI/ML W3 D18 - RAG
+DESCRIPTION:Topic: RAG: chunking\, embeddings\, vector DBs/ANN (HNSW/IVF-P
+ Q)\, hybrid BM25+dense\, re-ranking\, RAG evaluation\nRead: Handbook ch. 
+ 8\, 9\, 12\, vector search\, production RAG\, RAG/agents/evals pack\nDSA:
+  Coin Change\, Longest Increasing Subsequence\nVisual first: Pinecone\, H
+ NSW <https://www.pinecone.io/learn/series/faiss/hnsw/> 12m\nInterview gem
+ s: G-01–13 · MUST: G-01\, G-05\, G-09\, G-12\n\nLoop: DSA first (timeb
+ oxed) -> visual primer + sketch from memory (guides/visual-guides.md) -> 
+ cheatsheet formulas -> must-do gems out loud (interview-gems/) -> log gap
+ s in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d19-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270122T190000
+DTEND:20270122T200000
+SUMMARY:AI/ML W3 D19 - Adaptation
+DESCRIPTION:Topic: Adaptation: SFT\, LoRA/QLoRA\, RLHF/PPO vs DPO\, quanti
+ zation\, distillation\nRead: Handbook ch. 13–14\, HuggingFace-Cheatshee
+ t\, LoRA/QLoRA/DPO 1-pager\, RLHF vs DPO\, quantization\nDSA: Merge Inter
+ vals\nVisual first: Visual guide to quantization <https://newsletter.maar
+ tengrootendorst.com/p/a-visual-guide-to-quantization> 12m\nInterview gems
+ : L-24–32\, 37–39\, 42\, 43 + G-43 · MUST: L-24\, L-29\, L-31\, L-43
+ \, G-43\n\nLoop: DSA first (timeboxed) -> visual primer + sketch from mem
+ ory (guides/visual-guides.md) -> cheatsheet formulas -> must-do gems out 
+ loud (interview-gems/) -> log gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d20-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270123T100000
+DTEND:20270123T123000
+SUMMARY:AI/ML W3 D20 - Agents (ReAct\, tools\, memory\, planning\, MCP\, m
+ ulti-agent)...
+DESCRIPTION:Topic: Agents (ReAct\, tools\, memory\, planning\, MCP\, multi
+ -agent)\, guardrails\, LLM evaluation\, serving (vLLM\, continuous batchi
+ ng\, PagedAttention\, latency/cost). Build: W3 notebook\nRead: Handbook c
+ h. 16\, LLM course roadmap\, tool calling\, MCP\, LLM eval\nDSA: Unique P
+ aths\nVisual first: Visual guide to LLM agents <https://newsletter.maarte
+ ngrootendorst.com/p/a-visual-guide-to-llm-agents> 15m\nInterview gems: G-
+ 14–24\, 27–42 · MUST: G-14\, G-17\, G-19\, G-23\, G-31\, G-35\n\nLoo
+ p: DSA first (timeboxed) -> visual primer + sketch from memory (guides/vi
+ sual-guides.md) -> cheatsheet formulas -> must-do gems out loud (intervie
+ w-gems/) -> log gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d21-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270124T100000
+DTEND:20270124T123000
+SUMMARY:AI/ML W3 D21 - Multimodal LLMs / VLMs
+DESCRIPTION:Topic: Multimodal LLMs / VLMs. Review: 05-nlp-llm-rag-agents f
+ lashcards\; self-test\nRead: Handbook ch. 11\, CME 296 VLM section\, VLM 
+ architectures\, multimodal RAG\nDSA: Longest Common Subsequence\nVisual f
+ irst: Raschka\, Understanding multimodal LLMs <https://magazine.sebastian
+ raschka.com/p/understanding-multimodal-llms> 15m\nInterview gems: L-44\, 
+ L-45 + rapid-fire of 05/06 · MUST: L-44\, L-45\n\nLoop: DSA first (timeb
+ oxed) -> visual primer + sketch from memory (guides/visual-guides.md) -> 
+ cheatsheet formulas -> must-do gems out loud (interview-gems/) -> log gap
+ s in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d22-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270125T190000
+DTEND:20270125T200000
+SUMMARY:AI/ML W4 D22 - ML system design framework
+DESCRIPTION:Topic: ML system design framework: requirements → metrics 
+ → data → features → model → serving → monitoring\nRead: ML-Syst
+ ems-Design-ChipHuyen.pdf\, DMLS-02\, ML system design sheet\nDSA: Jump Ga
+ me\nVisual first: Chip Huyen\, ML systems design <https://huyenchip.com/m
+ achine-learning-systems-design/toc.html> (skim figures) 10m\nInterview ge
+ ms: framework + S-01–08\, 39 · MUST: framework\, S-01\, S-05\, S-39\n\
+ nLoop: DSA first (timeboxed) -> visual primer + sketch from memory (guide
+ s/visual-guides.md) -> cheatsheet formulas -> must-do gems out loud (inte
+ rview-gems/) -> log gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d23-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270126T190000
+DTEND:20270126T200000
+SUMMARY:AI/ML W4 D23 - Deployment & monitoring
+DESCRIPTION:Topic: Deployment & monitoring: batch vs online\, drift\, cont
+ inual learning\, shadow/canary/A-B\, feature stores\nRead: DMLS-07\, DMLS
+ -08\, DMLS-09\, MLOps/MLflow/monitoring pack\, GenAI observability\nDSA: 
+ Find Median from Data Stream\nVisual first: Evidently\, Data drift explai
+ ned <https://www.evidentlyai.com/ml-in-production/data-drift> 10m\nInterv
+ iew gems: S-11–33\, 40 · MUST: S-11\, S-12\, S-14\, S-24\, S-26\, S-29
+ \n\nLoop: DSA first (timeboxed) -> visual primer + sketch from memory (gu
+ ides/visual-guides.md) -> cheatsheet formulas -> must-do gems out loud (i
+ nterview-gems/) -> log gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d24-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270127T190000
+DTEND:20270127T200000
+SUMMARY:AI/ML W4 D24 - Design drill (45 min)
+DESCRIPTION:Topic: Design drill (45 min): enterprise RAG assistant (docs Q
+ &A with citations\, access control\, eval\, cost)\nRead: Your W3 notebook
+  + 06-mlops-system-design cards\, production LLM app\, inference optimiza
+ tion\, speculative decoding\nDSA: Network Delay Time (Dijkstra)\nVisual f
+ irst: Redraw: RAG pipeline + ACL filter + eval loop from memory\, then co
+ mpare with Anthropic agents <https://www.anthropic.com/engineering/buildi
+ ng-effective-agents> and Pinecone HNSW <https://www.pinecone.io/learn/ser
+ ies/faiss/hnsw/>\nInterview gems: G-44–46 + S-36 · MUST: G-45\, G-44\,
+  S-36\n\nLoop: DSA first (timeboxed) -> visual primer + sketch from memor
+ y (guides/visual-guides.md) -> cheatsheet formulas -> must-do gems out lo
+ ud (interview-gems/) -> log gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d25-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270128T190000
+DTEND:20270128T200000
+SUMMARY:AI/ML W4 D25 - Design drill (45 min)
+DESCRIPTION:Topic: Design drill (45 min): camera-based perception / visual
+  defect detection at the edge (data engine\, labeling\, active learning\,
+  OTA updates)\nRead: DMLS-10\, vision edge deployment\, edge inference\nD
+ SA: Timed: 1 medium in 25 min\nVisual first: Tesla AI Day 2021 <https://w
+ ww.youtube.com/watch?v=j0z4FweCy4M>: data engine / auto-labelling part 15
+ m\nInterview gems: S-09\, S-10 + V-31\, 32\, 35 · MUST: S-09\, V-31\, V-
+ 35\n\nLoop: DSA first (timeboxed) -> visual primer + sketch from memory (
+ guides/visual-guides.md) -> cheatsheet formulas -> must-do gems out loud 
+ (interview-gems/) -> log gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d26-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270129T190000
+DTEND:20270129T200000
+SUMMARY:AI/ML W4 D26 - Classical AI & RL quick pass
+DESCRIPTION:Topic: Classical AI & RL quick pass: search/A*\, MDPs\, Q-lear
+ ning\, policy gradients\, PPO (link to RLHF)\nRead: super-cheatsheet-arti
+ ficial-intelligence.pdf\, RL sheet\, value vs policy RL\nDSA: Timed: 1 me
+ dium in 25 min\nVisual first: Red Blob Games\, A* introduction <https://w
+ ww.redblobgames.com/pathfinding/a-star/introduction.html> + MLU Reinforce
+ ment learning <https://mlu-explain.github.io/reinforcement-learning/> 12m
+ \nInterview gems: Revisit L-27\, L-28 (PPO ↔ RLHF) · MUST: L-27\n\nLoo
+ p: DSA first (timeboxed) -> visual primer + sketch from memory (guides/vi
+ sual-guides.md) -> cheatsheet formulas -> must-do gems out loud (intervie
+ w-gems/) -> log gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d27-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270130T100000
+DTEND:20270130T123000
+SUMMARY:AI/ML W4 D27 - ML coding interview drill
+DESCRIPTION:Topic: ML coding interview drill: W4 notebook — k-means\, kN
+ N\, softmax-CE gradient\, attention\, metrics\, all timed\nRead: ML-Inter
+ view-Questions\, SQL study guide (MIT 15.003: joins\, window functions\, 
+ CTEs\, for K-26–29)\, SQL window functions\nDSA: 2 mediums timed\nVisua
+ l first: Karpathy\, Let's build GPT <https://www.youtube.com/watch?v=kCc8
+ FmEb1nY> (attention-coding part\, ~30m)\nInterview gems: K-01–29 · MUS
+ T: K-01\, K-04\, K-08\, K-09\, K-14\, K-21\n\nLoop: DSA first (timeboxed)
+  -> visual primer + sketch from memory (guides/visual-guides.md) -> cheat
+ sheet formulas -> must-do gems out loud (interview-gems/) -> log gaps in 
+ your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aiml-crash-d28-20270104@study-plan
+DTSTAMP:20261230T105249Z
+DTSTART:20270131T100000
+DTEND:20270131T123000
+SUMMARY:AI/ML W4 D28 - Full mock (2
+DESCRIPTION:Topic: Full mock (2.5 h): 30 min DSA · 30 min rapid-fire on a
+ ll decks · 45 min system design · 15 min behavioral (STAR pages at the 
+ end of ML_cheatsheets.pdf) · 30 min gap-log review\nRead: 07-dsa-pattern
+ s\, behavioral guide + rubrics\nDSA: in mock\nVisual first: Redraw all 25
+  must-draw diagrams (§4) in 20 min and mark the ones you couldn't\nInter
+ view gems: K-30–41 + S-34\, 35\, 37\, 38 · MUST: K-30\, K-33\, K-34\, 
+ S-34\n\nLoop: DSA first (timeboxed) -> visual primer + sketch from memory
+  (guides/visual-guides.md) -> cheatsheet formulas -> must-do gems out lou
+ d (interview-gems/) -> log gaps in your gap log (templates/gap-log.md)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study block
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
