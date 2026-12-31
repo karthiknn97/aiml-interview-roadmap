@@ -81,6 +81,17 @@ Courses, books and tools for camera geometry, SfM, bundle adjustment and SLAM. T
 | Differentiable geometry | [Kornia geometry](https://kornia.readthedocs.io/en/latest/geometry.html) | PyTorch versions of the camera, epipolar and homography operations | Optional |
 | Feed-forward 3D | [VGGT repo](https://github.com/facebookresearch/vggt) | Cameras, depth and point maps from images in one forward pass | Optional |
 
+## Human-centric computer vision
+
+**W2 D13 or extended CV review.** Start with the first sheet in each row. Draw the pipeline from memory, solve its interview drill, then use the linked papers to compare alternatives.
+
+| Track | Study in order | Interview check |
+|---|---|---|
+| Body | [2D pose and OKS](../guides/05-Computer-Vision/08-Body/01-2D-Pose/README.md) · [3D pose and mesh](../guides/05-Computer-Vision/08-Body/02-3D-Pose-Mesh/README.md) · [tracking and actions](../guides/05-Computer-Vision/08-Body/03-Tracking-Actions/README.md) | Why can better aligned joint error coexist with worse motion? |
+| Hands | [Landmarks](../guides/05-Computer-Vision/09-Hands/01-Landmarks-Tracking/README.md) · [mesh and contact](../guides/05-Computer-Vision/09-Hands/02-Mesh-Object-Interaction/README.md) · [gestures](../guides/05-Computer-Vision/09-Hands/03-Gesture-Recognition/README.md) | How would you count a pinch once, even when hands cross? |
+| Face | [Detection and alignment](../guides/05-Computer-Vision/10-Face/01-Detection-Alignment/README.md) · [recognition](../guides/05-Computer-Vision/10-Face/02-Recognition-Evaluation/README.md) · [liveness and forensics](../guides/05-Computer-Vision/10-Face/03-Liveness-Deepfake-Evaluation/README.md) · [3D landmarks and expression](../guides/05-Computer-Vision/10-Face/04-Landmarks-3D-Expression/README.md) | Which performance drops come from the crop rather than the embedding? |
+| Head and eyes | [Head pose](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/01-Head-Pose/README.md) · [gaze and eye state](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/02-Gaze-Eye-State/README.md) · [driver monitoring](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/03-Driver-Monitoring/README.md) | How do you measure missed events and nuisance alerts under occlusion? |
+
 ## LLM and agentic AI deep dive
 
 Official guides, specs and explainers for LLM internals, RAG, agents, orchestration, harnesses, memory, evals and security. The matching cheatsheets and papers are linked in the cheatsheet library ([06 NLP and LLMs](cheatsheet-library.md#06-nlp-and-llms), [12 Agentic AI](cheatsheet-library.md#12-agentic-ai)); the [LLMs and agents cheatsheet](../guides/llms-and-agents.md) summarises them. Verified reachable in Dec 2026.

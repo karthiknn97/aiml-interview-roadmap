@@ -182,6 +182,8 @@ Training is usually done in stages: (1) align the connector on caption pairs wit
 
 ## 10. 3D, video and driving
 
+**Interview practice:** [Human-centric computer vision](../resources/online-references.md#human-centric-computer-vision) has 13 short sheets on body pose, hand tracking, face analysis, head pose, gaze and driver monitoring. Each pairs a worked example or design question with a reading path.
+
 | Topic | Key idea |
 |---|---|
 | Monocular depth | Relative depth is scale-ambiguous; metric depth needs camera intrinsics or learned scale. **Depth Anything** trains on large unlabeled data with a teacher; V2 uses synthetic labels for sharp detail |

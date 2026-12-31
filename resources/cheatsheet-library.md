@@ -303,6 +303,97 @@ By Afshine and Shervine Amidi (MIT licence). The four *super* cheatsheets are th
 | [SuperPoint 2017](https://arxiv.org/abs/1712.07629) | PDF | arxiv.org |
 | [VGGT 2025](https://arxiv.org/abs/2503.11651) | PDF | arxiv.org |
 
+### Body: 2D pose
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/08-Body/01-2D-Pose/README.md) | Markdown | This guide |
+
+### Body: 3D pose and mesh
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Human Modelling and Pose Overview](https://arxiv.org/abs/2406.19290) | PDF | arxiv.org |
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/08-Body/02-3D-Pose-Mesh/README.md) | Markdown | This guide |
+
+### Body: tracking and actions
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/08-Body/03-Tracking-Actions/README.md) | Markdown | This guide |
+
+### Hands: landmarks and tracking
+
+| Sheet | Format | Source |
+|---|---|---|
+| [3D Hand Pose Annotation Survey](https://arxiv.org/abs/2206.02257) | PDF | arxiv.org |
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/09-Hands/01-Landmarks-Tracking/README.md) | Markdown | This guide |
+
+### Hands: mesh and object interaction
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/09-Hands/02-Mesh-Object-Interaction/README.md) | Markdown | This guide |
+
+### Hands: gesture recognition
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Gesture Recognition Survey](https://arxiv.org/abs/2501.11992) | PDF | arxiv.org |
+| [On Device Gesture Recognition](https://arxiv.org/abs/2111.00038) | PDF | arxiv.org |
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/09-Hands/03-Gesture-Recognition/README.md) | Markdown | This guide |
+
+### Face: detection and alignment
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/10-Face/01-Detection-Alignment/README.md) | Markdown | This guide |
+| [SCRFD](https://arxiv.org/abs/2105.04714) | PDF | arxiv.org |
+| [YOLO5Face](https://arxiv.org/abs/2105.12931) | PDF | arxiv.org |
+
+### Face: recognition and evaluation
+
+| Sheet | Format | Source |
+|---|---|---|
+| [ArcFace](https://arxiv.org/abs/1801.07698) | PDF | arxiv.org |
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/10-Face/02-Recognition-Evaluation/README.md) | Markdown | This guide |
+| [VGGFace2](https://arxiv.org/abs/1710.08092) | PDF | arxiv.org |
+
+### Face: liveness and media forensics
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/10-Face/03-Liveness-Deepfake-Evaluation/README.md) | Markdown | This guide |
+
+### Face: landmarks, 3D and expression
+
+| Sheet | Format | Source |
+|---|---|---|
+| [DAD 3DHeads](https://arxiv.org/abs/2204.03688) | PDF | arxiv.org |
+| [Expression Recognition Survey](https://arxiv.org/abs/2408.15777) | PDF | arxiv.org |
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/10-Face/04-Landmarks-3D-Expression/README.md) | Markdown | This guide |
+| [STAR Loss](https://arxiv.org/abs/2306.02763) | PDF | arxiv.org |
+
+### Head: orientation
+
+| Sheet | Format | Source |
+|---|---|---|
+| [6DRepNet](https://arxiv.org/abs/2202.12555) | PDF | arxiv.org |
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/01-Head-Pose/README.md) | Markdown | This guide |
+
+### Head: gaze and eye state
+
+| Sheet | Format | Source |
+|---|---|---|
+| [L2CS Net](https://arxiv.org/abs/2203.03339) | PDF | arxiv.org |
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/02-Gaze-Eye-State/README.md) | Markdown | This guide |
+
+### Head: driver monitoring
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/03-Driver-Monitoring/README.md) | Markdown | This guide |
+
 ## 06 NLP and LLMs
 
 ### Cheatsheets
