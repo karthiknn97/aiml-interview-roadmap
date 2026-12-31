@@ -394,6 +394,54 @@ By Afshine and Shervine Amidi (MIT licence). The four *super* cheatsheets are th
 |---|---|---|
 | [Interview cheatsheet and reading path](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/03-Driver-Monitoring/README.md) | Markdown | This guide |
 
+### Camera drowsiness: study path
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/04-Camera-Drowsiness/README.md) | Markdown | This guide |
+
+### Camera drowsiness: imaging
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Blink Detection Xiong 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11784707/) | PDF | pmc.ncbi.nlm.nih.gov |
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/04-Camera-Drowsiness/01-Camera-Eyes/README.md) | Markdown | This guide |
+
+### Camera drowsiness: blink dynamics
+
+| Sheet | Format | Source |
+|---|---|---|
+| [PERCLOS Review Abe 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10108649/) | PDF | pmc.ncbi.nlm.nih.gov |
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/04-Camera-Drowsiness/02-Blinks-PERCLOS/README.md) | Markdown | This guide |
+
+### Camera drowsiness: labels and datasets
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Observer Ratings Anund 2013](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0064782) | PDF | journals.plos.org |
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/04-Camera-Drowsiness/03-Labels-Datasets/README.md) | Markdown | This guide |
+| [UL DD Bodaghi 2025](https://arxiv.org/abs/2507.13403) | PDF | arxiv.org |
+
+### Camera drowsiness: temporal models
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Multi Timescale Massoz 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6165048/) | PDF | pmc.ncbi.nlm.nih.gov |
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/04-Camera-Drowsiness/04-Temporal-Models/README.md) | Markdown | This guide |
+
+### Camera drowsiness: validation
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Implementation Challenges Perkins](https://arxiv.org/abs/2109.08355) | PDF | arxiv.org |
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/04-Camera-Drowsiness/05-Validation/README.md) | Markdown | This guide |
+
+### Camera drowsiness: interview lab
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Interview cheatsheet and reading path](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/04-Camera-Drowsiness/06-Interview-Lab/README.md) | Markdown | This guide |
+
 ## 06 NLP and LLMs
 
 ### Cheatsheets

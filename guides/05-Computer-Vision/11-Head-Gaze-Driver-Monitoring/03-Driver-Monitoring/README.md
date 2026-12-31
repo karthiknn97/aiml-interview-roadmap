@@ -1,5 +1,7 @@
 # Driver monitoring: design an evaluation, not just a classifier
 
+**Deep dive:** [Camera-based drowsiness detection](../04-Camera-Drowsiness/README.md) covers eyelid dynamics, camera quality, datasets, temporal models, automotive validation and a runnable replay exercise.
+
 ```text
 timestamped video -> visibility and quality checks -> face / head / eyes / hands
                   -> time-aligned observations -> event logic -> reviewable output

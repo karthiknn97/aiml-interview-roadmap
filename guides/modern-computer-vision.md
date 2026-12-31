@@ -182,7 +182,7 @@ Training is usually done in stages: (1) align the connector on caption pairs wit
 
 ## 10. 3D, video and driving
 
-**Interview practice:** [Human-centric computer vision](../resources/online-references.md#human-centric-computer-vision) has 13 short sheets on body pose, hand tracking, face analysis, head pose, gaze and driver monitoring. Each pairs a worked example or design question with a reading path.
+**Interview practice:** [Human-centric computer vision](../resources/online-references.md#human-centric-computer-vision) covers body pose, hand tracking, face analysis, head pose, gaze and driver monitoring. The [camera drowsiness track](../resources/online-references.md#camera-based-drowsiness-detection) adds worked examples, a timestamp replay and automotive validation questions.
 
 | Topic | Key idea |
 |---|---|

@@ -92,6 +92,10 @@ Courses, books and tools for camera geometry, SfM, bundle adjustment and SLAM. T
 | Face | [Detection and alignment](../guides/05-Computer-Vision/10-Face/01-Detection-Alignment/README.md) · [recognition](../guides/05-Computer-Vision/10-Face/02-Recognition-Evaluation/README.md) · [liveness and forensics](../guides/05-Computer-Vision/10-Face/03-Liveness-Deepfake-Evaluation/README.md) · [3D landmarks and expression](../guides/05-Computer-Vision/10-Face/04-Landmarks-3D-Expression/README.md) | Which performance drops come from the crop rather than the embedding? |
 | Head and eyes | [Head pose](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/01-Head-Pose/README.md) · [gaze and eye state](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/02-Gaze-Eye-State/README.md) · [driver monitoring](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/03-Driver-Monitoring/README.md) | How do you measure missed events and nuisance alerts under occlusion? |
 
+### Camera-based drowsiness detection
+
+**[Start the six-session track](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/04-Camera-Drowsiness/README.md)** after head pose and eye state. Short on time? Try the [PERCLOS example](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/04-Camera-Drowsiness/02-Blinks-PERCLOS/README.md), [warning evaluation](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/04-Camera-Drowsiness/05-Validation/README.md) and [mock interview with Python replay](../guides/05-Computer-Vision/11-Head-Gaze-Driver-Monitoring/04-Camera-Drowsiness/06-Interview-Lab/README.md).
+
 ## LLM and agentic AI deep dive
 
 Official guides, specs and explainers for LLM internals, RAG, agents, orchestration, harnesses, memory, evals and security. The matching cheatsheets and papers are linked in the cheatsheet library ([06 NLP and LLMs](cheatsheet-library.md#06-nlp-and-llms), [12 Agentic AI](cheatsheet-library.md#12-agentic-ai)); the [LLMs and agents cheatsheet](../guides/llms-and-agents.md) summarises them. Verified reachable in Dec 2026.
