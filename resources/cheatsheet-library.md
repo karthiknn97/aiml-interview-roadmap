@@ -269,6 +269,40 @@ By Afshine and Shervine Amidi (MIT licence). The four *super* cheatsheets are th
 | [09 3D Generation](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/3d_generation_tutorial_en.md) | Web page | github.com/wanshuiyin |
 | [10 World Models](https://github.com/wanshuiyin/ARIS-in-AI-Offer/blob/main/docs/tutorials/world_models_tutorial_en.md) | Web page | github.com/wanshuiyin |
 
+### 3D multi-view geometry: book chapters
+
+| Sheet | Format | Source |
+|---|---|---|
+| [Hartley Zisserman MVG Ch1 Introduction](https://www.robots.ox.ac.uk/~vgg/hzbook/hzbook2/HZintroduction.pdf) | PDF | robots.ox.ac.uk |
+| [Hartley Zisserman MVG Ch9 Epipolar Geometry](https://www.robots.ox.ac.uk/~vgg/hzbook/hzbook2/HZepipolar.pdf) | PDF | robots.ox.ac.uk |
+
+### 3D multi-view geometry: classic papers
+
+| Sheet | Format | Source |
+|---|---|---|
+| [COLMAP Pixelwise View Selection MVS 2016](https://demuc.de/papers/schoenberger2016mvs.pdf) | PDF | demuc.de |
+| [COLMAP Structure from Motion Revisited 2016](https://demuc.de/papers/schoenberger2016sfm.pdf) | PDF | demuc.de |
+| [GLOMAP Global SfM Revisited 2024](https://arxiv.org/abs/2407.20219) | PDF | arxiv.org |
+| [Hartley In Defense of the Eight Point Algorithm 1997](https://www.cse.unr.edu/~bebis/CS485/Handouts/hartley.pdf) | PDF | cse.unr.edu |
+| [Nister Efficient Five Point Relative Pose 2004](https://www-users.cse.umn.edu/~hspark/CSci5980/nister.pdf) | PDF | www-users.cse.umn.edu |
+| [ORB SLAM3 2020](https://arxiv.org/abs/2007.11898) | PDF | arxiv.org |
+| [Triggs Bundle Adjustment Modern Synthesis 2000](https://www.cs.jhu.edu/~misha/ReadingSeminar/Papers/Triggs00.pdf) | PDF | cs.jhu.edu |
+| [Zhang Flexible Camera Calibration 2000](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr98-71.pdf) | PDF | microsoft.com |
+
+### 3D multi-view geometry: learning-based 3D
+
+| Sheet | Format | Source |
+|---|---|---|
+| [3D Gaussian Splatting 2023](https://arxiv.org/abs/2308.04079) | PDF | arxiv.org |
+| [DROID SLAM 2021](https://arxiv.org/abs/2108.10869) | PDF | arxiv.org |
+| [DUSt3R 2023](https://arxiv.org/abs/2312.14132) | PDF | arxiv.org |
+| [LightGlue 2023](https://arxiv.org/abs/2306.13643) | PDF | arxiv.org |
+| [LoFTR 2021](https://arxiv.org/abs/2104.00680) | PDF | arxiv.org |
+| [MASt3R 2024](https://arxiv.org/abs/2406.09756) | PDF | arxiv.org |
+| [SuperGlue 2019](https://arxiv.org/abs/1911.11763) | PDF | arxiv.org |
+| [SuperPoint 2017](https://arxiv.org/abs/1712.07629) | PDF | arxiv.org |
+| [VGGT 2025](https://arxiv.org/abs/2503.11651) | PDF | arxiv.org |
+
 ## 06 NLP and LLMs
 
 ### Cheatsheets

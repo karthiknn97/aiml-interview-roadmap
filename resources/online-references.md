@@ -59,7 +59,27 @@ Explainers for modern CV (detection, DETR, RTM, SAM, ViTs, DINO, JEPA, VLMs, 3D 
 | Deployment | [TensorRT: ONNX quick start](https://docs.nvidia.com/deeplearning/tensorrt/latest/getting-started/quick-start-onnx-deployment.html) · [best practices](https://docs.nvidia.com/deeplearning/tensorrt/latest/performance/best-practices.html) | Export, precision choice, profiling | W2 D13, W4 D23 |
 | Quantization | [ONNX Runtime quantization](https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html) | Static vs dynamic INT8, calibration and accuracy debugging | W4 D23 |
 | Video pipelines | [NVIDIA DeepStream overview](https://docs.nvidia.com/deepstream/text/DS_Overview) | Multi-stream video analytics pipeline on Jetson/GPU | W4 D23 |
-| Large papers (linked only, >30 MB) | [DINO](https://arxiv.org/abs/2104.14294) · [DiT](https://arxiv.org/abs/2212.09748) · [SAM 3](https://arxiv.org/abs/2511.16719) · [Depth Anything V2](https://arxiv.org/abs/2406.09414) · [3D Gaussian Splatting](https://arxiv.org/abs/2308.04079) | Too large to keep a copy | As needed |
+| Large papers (linked only, >30 MB) | [DINO](https://arxiv.org/abs/2104.14294) · [DiT](https://arxiv.org/abs/2212.09748) · [SAM 3](https://arxiv.org/abs/2511.16719) · [Depth Anything V2](https://arxiv.org/abs/2406.09414) | Too large to keep a copy | As needed |
+
+## 3D multi-view geometry
+
+Courses, books and tools for camera geometry, SfM, bundle adjustment and SLAM. The key papers are linked in the [cheatsheet library](cheatsheet-library.md#3d-multi-view-geometry-classic-papers); the [modern CV cheatsheet](../guides/modern-computer-vision.md#10-3d-video-and-driving) summarises them. Verified reachable in Dec 2026.
+
+| Topic | Reference | Why it's here | Use on |
+|---|---|---|---|
+| Textbook (free) | [Szeliski: Computer Vision, 2nd ed.](https://szeliski.org/Book/) | Free PDF; chapters 2, 7–13 cover image formation, calibration, SfM, stereo and 3D reconstruction | W2 D13 |
+| The MVG bible | [Hartley & Zisserman: Multiple View Geometry](https://www.robots.ox.ac.uk/~vgg/hzbook/) | Book page; two free sample chapters are in the library | As needed |
+| State estimation | [Barfoot: State Estimation for Robotics (free PDF)](https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser24.pdf) | SO(3)/SE(3), Gauss-Newton on manifolds, filtering vs batch estimation | Optional |
+| Video lectures | [Cyrill Stachniss (photogrammetry, SLAM)](https://www.youtube.com/@CyrillStachniss) | Short whiteboard lectures on camera models, DLT, epipolar geometry, BA and SLAM | W2 D13 |
+| Course | [CMU 16-822: Geometry-based Methods in Vision](https://geometric3d.github.io/) | Slides and assignments: projective geometry to SfM and learned 3D | Optional |
+| Course | [First Principles of Computer Vision (Shree Nayar)](https://fpcv.cs.columbia.edu/) | Visual, short lectures on image formation, calibration, stereo and SfM | W2 D13 |
+| Calibration in code | [OpenCV: camera calibration](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html) · [epipolar geometry](https://docs.opencv.org/4.x/da/de9/tutorial_py_epipolar_geometry.html) · [calib3d API](https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html) | Zhang calibration, F/E matrices, solvePnP, recoverPose, triangulation | W2 D13 |
+| Bundle adjustment | [SciPy cookbook: large-scale BA](https://scipy-cookbook.readthedocs.io/items/bundle_adjustment.html) | BA on the BAL dataset with sparse Jacobians, in about 100 lines | Optional |
+| SfM in practice | [COLMAP tutorial](https://colmap.github.io/tutorial.html) · [GLOMAP](https://github.com/colmap/glomap) | Incremental vs global SfM pipelines, and how to run them | Optional |
+| Registration | [Open3D: ICP registration](https://www.open3d.org/docs/release/tutorial/pipelines/icp_registration.html) | Point-to-point vs point-to-plane ICP, with code | Optional |
+| Factor graphs | [GTSAM: factor graphs and SLAM](https://gtsam.org/tutorials/intro.html) | Pose graphs and smoothing in one tutorial | Optional |
+| Differentiable geometry | [Kornia geometry](https://kornia.readthedocs.io/en/latest/geometry.html) | PyTorch versions of the camera, epipolar and homography operations | Optional |
+| Feed-forward 3D | [VGGT repo](https://github.com/facebookresearch/vggt) | Cameras, depth and point maps from images in one forward pass | Optional |
 
 ## LLM and agentic AI deep dive
 
